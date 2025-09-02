@@ -1,0 +1,77 @@
+* {
+    font-family: "Oxanium", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.encabezado-01 {
+    text-align: center;
+    background: linear-gradient(rgba(255, 0, 0, 0.065),#f8017493), url('../img/portada_abs.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 20px 0;
+    color: white;
+}
+
+.encabezado-01 img {
+    margin: 20px;
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+}
+
+.encabezado-01 h1,
+.encabezado-01 h2,
+.encabezado-01 h3 {
+    margin: 2px 0;
+    line-height: 1.2;
+}
+
+.contenido-01 {
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+    border-radius: 5px;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+.recursos-01 {
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+.bloques-01 {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+}
+
+.bloques-01 div {
+    flex: 1;
+    padding: 70px;
+    min-width: 200px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #322c8e;
+    color: white;
+}
